@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 428｜Two-Colour Seal: keeps the photograph and turns its subject into a commemorative square stamp on a warm off-white ground, with large geometric shapes layered diagonally out of step inside the stamp face. Relief-cut single lines, hard-edge flat colour, stipple and horizontal rules share one block with the lettering, stamped with dry-brush gaps and pooled ink. A cool hue and a warm hue from the photo lock as vivid mid-high-key spot colours, cool for lettering and rules, warm for the subject. The stamp sits centred and slightly high, with a left-aligned exhibit label below: a heavy small title, a place at the right and a short description, plus English romanisation inside the stamp. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-428 or asks for a two-colour seal, stippled souvenir stamp or exhibit-label poster from a photo.",
+  "short_description": "双色钤印：把照片主体收成暖灰底上的双色方印，冷色管字与线，暖色管主体",
+  "zh-CN": {
+    "name": "双色钤印",
+    "tagline": "把照片主体收成暖灰底上的双色方印，冷色管字与线，暖色管主体。",
+    "look": "上半留着原照片的真实摄影风貌，主体、光影和现场都在，不往照片上加字。下半换成暖灰白的底，居中略偏上放方形纪念印，主体收成几何大形，斜着错开层层叠进印面；阳刻单线、硬边平涂、点画和横向平行线带与字一起刻在印上，钤出来带着飞白和积色。颜色随照片取冷色与暖色，锁成中高调的鲜亮专色，冷色管字和线带，暖色管主体，冷暖对得很开。印面沿中轴摆，页边留得很宽，图文不碰边，图文和空白大致相当，空白处不加装饰；印里标题旁边并排英文拼写，印下左对齐展签，粗重的小标题、右端小地名、短描述，标题写照片里的具体物件、动作或地点，不写感悟，文字不限语种，用到中文时用简体。",
+    "traits": [
+      "冷暖双色专色方印",
+      "斜向错位的几何大形",
+      "点画飞白与平行线带",
+      "暖灰白底与宽页边",
+      "展签式图注"
+    ],
+    "good": [
+      "轮廓清楚的单个主体：一只狗、一棵盆栽、一辆旧车、一个人",
+      "能收成几何大形的旅行物件：行李箱、甜筒、缆车、帆船",
+      "冷色和暖色都明显的明亮照片：蓝天配暖色的物、黄底配冷色的食物"
+    ],
+    "poor": [
+      "想要多色、渐变，或把下半画成写实照片",
+      "空白处要加纹样、图文要贴边，或标题要写感悟",
+      "密密麻麻的人群，或满是小字招牌的街景，收不进几块大形"
+    ]
+  },
+  "en": {
+    "name": "Two-Colour Seal",
+    "tagline": "Turns the subject into a two-colour seal on warm off-white, cool for type and rules, warm for the subject.",
+    "look": "The upper half keeps the photograph as it was taken, with the subject, the light and the place left as they are and no words added there. The lower half sets a commemorative stamp on a warm off-white ground, centred a little high on the axis, the subject reduced to large geometric shapes stepped diagonally out of line inside a square face, drawn with relief-cut single lines, hard-edge flat colour, stippled fills and horizontal bands of parallel rules, lettering and image cut into the same block and stamped with dry-brush gaps and pooled ink. A cool hue and a warm hue come from the photograph and lock as vivid mid-high-key spot colours, cool for the lettering and the rules, warm for the subject; the margins stay wide, nothing touches an edge, image and lettering roughly balance the empty ground, and that ground stays bare. Inside the stamp the title sits beside English romanisation, and below it a left-aligned exhibit label carries a small heavy title, a place name at the right end and a short description, naming an object, an action or a place from the photograph rather than a personal remark, in any language, with Chinese in simplified characters when Chinese is used.",
+    "traits": [
+      "Cool and warm spot-colour seal",
+      "Diagonal stepped geometric forms",
+      "Stipple, dry-brush and parallel rules",
+      "Warm off-white and wide margins",
+      "Exhibit-label caption"
+    ],
+    "good": [
+      "A single subject with a clear outline: a dog, a potted plant, an old car, a person",
+      "Travel things that reduce to large geometric shapes: suitcases, an ice cream, a cable car, a sailboat",
+      "A bright photo with a clear cool hue and a clear warm hue: blue sky with a warm object, a yellow ground with cool food"
+    ],
+    "poor": [
+      "Requests for many colours, a gradient, or a photographic lower half",
+      "Requests for decoration in the empty ground, type or image touching the edge, or a title that states a feeling",
+      "A dense crowd, or a street full of small signs, which will not gather into a few large shapes"
+    ]
+  },
+  "ja": {
+    "name": "二色の記念印",
+    "tagline": "写真の主体を暖かな灰白の方形印にまとめ、冷色は文字と線、暖色は主体に使います。",
+    "look": "上半分は撮ったままの写真で、主体と光と場はそのまま残り、ここに文字は足しません。下半分は暖かな灰白の地に、軸の中央よりわずかに高く置いた方形の記念印で、主体を幾何の大きな形にまとめ、斜めにずらして重ねて印面へ収め、陽刻の単線、硬い平塗り、点描、横方向の平行線の帯を文字と一緒に同じ版へ刻み、かすれとインクの溜まりが出るように押します。色は写真から取った冷色と暖色を、中高調で鮮やかな特色に固定し、冷色は文字と線、暖色は主体に使い、冷暖を強く対比させ、余白は広く、図も文字も縁に触れず、図文と空白はおおよそ釣り合い、空白に飾りはありません。印の中では題のそばに英字の綴りを並べて同じ版に刻み、下には左揃えの展示ラベルとして、太い短い題、右端の小さな地名、短い説明を置き、題は写真の具体的な物か動作か場所を呼び、感想は書かず、言語は自由で、中国語を使うときは簡体字にします。",
+    "traits": [
+      "冷暖の特色による方形印",
+      "斜めにずらした幾何の大形",
+      "点描とかすれと平行線",
+      "暖かな灰白と広い余白",
+      "展示ラベルの図注"
+    ],
+    "good": [
+      "輪郭のはっきりした単体：犬、鉢植え、古い車、人",
+      "幾何の大形にまとめやすい旅の物：トランク、アイスクリーム、索道、帆船",
+      "冷色と暖色が取りやすい明るい写真：青空と暖色の物、黄色い背景と冷たい食べ物"
+    ],
+    "poor": [
+      "下半分を多色、グラデーション、写実のままにしたい場合",
+      "余白に模様を足したい、図文を縁に付けたい、題に感想を書きたい場合",
+      "人混みや、小さな看板文字で埋まった街は、大きな形に収まりません"
+    ]
+  },
+  "ko": {
+    "name": "두색 인장",
+    "tagline": "사진의 주체를 따뜻한 회백색 바탕의 사각 인장으로 모으고, 차가운 색은 글자와 선, 따뜻한 색은 주체에 씁니다.",
+    "look": "위쪽은 찍힌 그대로의 사진이라, 주체와 빛과 장소가 남고 글자는 더하지 않습니다. 아래쪽은 따뜻한 회백색 바탕에 중심보다 조금 높이 둔 사각 기념 인장이며, 주체는 기하학적 큰 형태로 줄여 비스듬히 어긋나게 겹쳐 인면 안에 모으고, 양각의 단선, 딱딱한 평칠, 점묘, 가로 평행선 띠를 글자와 함께 한 판에 새겨 날림과 먹이 고인 자국이 나게 찍습니다. 색은 사진에서 가져온 차가운 색과 따뜻한 색을 중고조의 선명한 별색으로 고정하고, 차가운 색은 글자와 선, 따뜻한 색은 주체에 쓰며, 냉온을 강하게 대비하고, 여백은 넓게 두어 그림과 글자가 가장자리에 닿지 않게 하고, 그림과 빈칸이 대략 맞먹게 하며 빈칸에는 장식을 넣지 않습니다. 인면 안에서는 제목 옆에 영어 철자를 나란히 새기고, 아래에는 왼쪽 정렬의 전시 라벨로 굵고 짧은 제목, 오른쪽 끝의 작은 지명, 짧은 설명을 두며, 제목은 사진 속 구체적인 물건이나 동작이나 장소를 부르고 감상을 쓰지 않으며, 언어는 가리지 않고 중국어를 쓸 때는 간체로 씁니다.",
+    "traits": [
+      "냉온 별색의 사각 인장",
+      "비스듬히 어긋난 기하 형태",
+      "점묘와 마른 붓, 평행선",
+      "따뜻한 회백 바탕과 넓은 여백",
+      "전시 라벨식 짧은 글"
+    ],
+    "good": [
+      "윤곽이 분명한 하나의 주체: 개, 화분, 옛 차, 사람",
+      "기하학적 큰 형태로 모으기 좋은 여행 물건: 여행 가방, 아이스크림, 케이블카, 돛단배",
+      "차가운 색과 따뜻한 색이 분명한 밝은 사진: 푸른 하늘과 따뜻한 사물, 노란 배경과 차가운 음식"
+    ],
+    "poor": [
+      "아래쪽을 여러 색, 그라데이션, 사실 사진으로 남기고 싶은 경우",
+      "빈칸에 무늬를 넣거나, 그림과 글자를 가장자리에 붙이거나, 제목에 감상을 쓰고 싶은 경우",
+      "사람이 빽빽한 장면이나 작은 간판 글자로 가득 찬 거리는 큰 형태로 모이지 않습니다"
+    ]
+  },
+  "ar": {
+    "name": "ختم اللونين",
+    "tagline": "يحوّل عنصر الصورة إلى ختم مربّع على أرضية رمادية دافئة، البارد للكتابة والخطوط والدافئ للعنصر.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت، فيظل العنصر والضوء والمكان، بلا كلمات جديدة. في النصف السفلي ختم تذكاري على أرضية بيضاء مائلة إلى الرمادي الدافئ، يرتفع قليلاً عن الوسط على المحور، ويُختزل العنصر إلى أشكال هندسية كبيرة تتراكب مائلةً بغير محاذاة داخل مربع، بخطوط محفورة مفردة ولون مسطّح حاد الحافة وتظليل منقّط وأشرطة خطوط أفقية متوازية، وتُحفر الكتابة مع الصورة في قالب واحد ويُختم بفجوات الفرشاة الجافة وتجمّع الحبر. يُستخرج من الصورة لون بارد وآخر دافئ ويُثبَّتان كلونين موضعيين زاهيين بدرجة فاتحة مشرقة، البارد للكتابة والخطوط والدافئ للعنصر، في تباين قوي بين الدفء والبرودة، وهوامش واسعة لا يلمسها شيء، ويتوازن الرسم والكتابة مع الفراغ تقريباً، ويخلو الفراغ من الزخرفة. داخل الختم يجاور العنوان تهجئة إنجليزية بالحروف اللاتينية في القالب نفسه، وتحته بطاقة عرض بمحاذاة اليسار فيها عنوان صغير ثقيل واسم مكان صغير في الطرف الأيمن ووصف قصير، ويسمّي العنوان شيئاً أو حركة أو مكاناً من الصورة لا انطباعاً، بأي لغة، وإن استُعملت الصينية فبالأحرف المبسّطة.",
+    "traits": [
+      "ختم بلونين موضعيين بارد ودافئ",
+      "أشكال هندسية مائلة متراكبة",
+      "تنقيط وفرشاة جافة وخطوط متوازية",
+      "أرضية رمادية دافئة وهوامش واسعة",
+      "تعليق على هيئة بطاقة عرض"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط: كلب، نبتة في أصيص، سيارة قديمة، شخص",
+      "أغراض سفر تُختزل إلى أشكال كبيرة: حقائب، مثلجات، تلفريك، مركب شراعي",
+      "صورة مضيئة فيها لون بارد واضح وآخر دافئ: سماء زرقاء مع شيء دافئ، خلفية صفراء مع طعام بارد"
+    ],
+    "poor": [
+      "طلب نصف سفلي متعدد الألوان أو متدرّج أو فوتوغرافي",
+      "طلب زخرفة في الفراغ، أو ملامسة الحافة، أو عنوان يكتب انطباعاً",
+      "زحام أو شارع مليء بلافتات صغيرة، إذ لا يُجمع المشهد في أشكال كبيرة"
+    ]
+  }
+}

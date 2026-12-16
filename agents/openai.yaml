@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 428"
+  short_description: "双色钤印：把照片主体收成暖灰底上的双色方印，冷色管字与线，暖色管主体"
+  default_prompt: "Use $xxd-panel-428 to turn my photo into Two-Colour Seal artwork."
